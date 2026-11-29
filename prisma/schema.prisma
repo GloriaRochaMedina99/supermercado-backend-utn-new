@@ -28,3 +28,9 @@ model Promocion {
   descripcion String
   imagen      String?
 }
+model Usuario {
+  id       Int    @id @default(autoincrement())
+  nombre   String
+  email    String @unique
+  password String
+}

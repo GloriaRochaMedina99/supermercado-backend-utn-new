@@ -7,6 +7,7 @@ import { ProductosModule } from '../../productos/productos.module';
 import { CategoriasModule } from '../../categorias/categorias.module';
 import { PromocionesModule } from '../../promociones/promociones.module';
 import { PrismaModule } from '../../modules/prisma/prisma.module';
+import { AuthModule } from '../auth/auth.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -21,6 +22,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     CategoriasModule,
     PromocionesModule,
     PrismaModule,
+    AuthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
